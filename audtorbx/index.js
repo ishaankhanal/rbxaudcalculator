@@ -14,4 +14,4 @@ function updateOutput(mode) {
 rbxInput.value = 1;
 updateOutput(mode);
 
-rbxInput.addEventListener('input', updateOutput(mode));
+rbxInput.addEventListener('input', () => updateOutput(mode));
